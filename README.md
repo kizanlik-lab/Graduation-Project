@@ -16,7 +16,7 @@ the studies done at terms Fall 25 and Spring 26.
 - Estimated prototype hardware cost of ~530–1,050 USD (midpoint ~750 USD), earning third place at the faculty exhibition.
 
 ## Files
-- `Logbooks`: Contains weekly enteries of both terms.
+- `Logbooks`: Contains weekly entries of both terms.
 - `Reports`: Final term reports of both terms.
-- `movement_correlation_analysis`: Correlation analysis between MediaPipe Angle Datas and Raw IMU Sensors (Coworked with Erdem Yalçın).
-- `Statistical Classification Report`: A data classification study done on old data extracted by old senior students. It answers two question: "Does the data extracted are correct?" and "Does less complex (compare to ML approaches) methods can help classification of our movement set?"
+- `movement_correlation_analysis`: Correlation analysis between MediaPipe Angle Data and Raw IMU Sensors (Coworked with Erdem Yalçın).
+- `Statistical Classification Report`: A data classification study done on old data extracted by old senior students. It answers two question: "Does the data extracted are correct?" and "Does less complex (compare to ML approaches) methods can help classification of our movement set?".
