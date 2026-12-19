@@ -1,6 +1,4 @@
-# Development of Electromyography (EMG)
-System of Dynamic Arm Support for Duchenne Muscular
-Dystrophy (DMD) Patients
+# Development of Electromyography (EMG) System of Dynamic Arm Support for Duchenne Muscular Dystrophy (DMD) Patients
 **Hacettepe University - ELE401/ELE402 Graduation Project I/II**
 
 This repository contains the studies done by owner of it. Multiple senior students had contribution on the project over a 3 to 4 years and 
@@ -21,5 +19,4 @@ the studies done at terms Fall 25 and Spring 26.
 - `Logbooks`: Contains weekly enteries of both terms.
 - `Reports`: Final term reports of both terms.
 - `movement_correlation_analysis`: Correlation analysis between MediaPipe Angle Datas and Raw IMU Sensors (Coworked with Erdem Yalçın).
-- `Statistical Classification Report`: A data classification study done on old data extracted by old senior students.
-- It answers two question: "Does the data extracted are correct?" and "Does less complex (compare to ML approaches) methods can help classification of our movement set?"
+- `Statistical Classification Report`: A data classification study done on old data extracted by old senior students. It answers two question: "Does the data extracted are correct?" and "Does less complex (compare to ML approaches) methods can help classification of our movement set?"
