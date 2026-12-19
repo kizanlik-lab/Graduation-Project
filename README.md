@@ -1,4 +1,3 @@
-![Uploading gpmac.png…]()
 # Development of Electromyography (EMG) System of Dynamic Arm Support for Duchenne Muscular Dystrophy (DMD) Patients
 **Hacettepe University - ELE401/ELE402 Graduation Project I/II**
 
